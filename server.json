@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.emiliocharles/apexxtech-rive",
+  "title": "APEXXTECH Rive Storefront",
+  "description": "Find Rive animation packs, compare licenses, and open APEXXTECH checkout links.",
+  "version": "1.8.0",
+  "websiteUrl": "https://www.apexxtech.io/products",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.apexxtech.io/api/mcp"
+    }
+  ]
+}
